@@ -1,0 +1,4 @@
+name = "VarianceReduction"
+authors = ["Your Name <your.email@example.com>"]
+version = "0.1.0"
+description = "A simple Julia project for Monte Carlo simulation."
